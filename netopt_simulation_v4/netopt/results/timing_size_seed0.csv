@@ -1,0 +1,5 @@
+method,inference_us,size_kB,trainable_parameters,training_seconds
+Fixed-threshold rule,0.5,0.1,4,0.0
+Capacity-aware rule,1.0,0.1,1,
+Decision Tree (plain Python tree walk),2.8,36.08984375,261,1.7923608999699354
+Decision Tree (scikit-learn predict),494.05,36.08984375,261,1.7923608999699354
